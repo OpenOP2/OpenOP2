@@ -104,7 +104,7 @@ Player:
 		FogCheckboxDisplayOrder: 3
 	FrozenActorLayer:
 	DamageNotifier:
-		ValidTargets: BaseBuilding
+		ValidTargets: Op2Building
 		Notification: BaseAttack
 	PlayerStatistics:
 	PlaceBeacon:

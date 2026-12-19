@@ -327,3 +327,7 @@ EditorWorld:
 	LoadWidgetAtGameStart:
 	EditorActionManager:
 	MarkerLayerOverlay:
+	TilingPathTool:
+		DefaultStart: Clear
+		DefaultInner: MudCliff
+		DefaultEnd: Clear

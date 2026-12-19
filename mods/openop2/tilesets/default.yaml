@@ -569,7 +569,7 @@ Templates:
 	Template@mud-cliff-n-1:
 		Id: 2042
 		Images: well0001.bmp
-		Size: 3,3
+		Size: 3,1
 		Frames: 156, 157, 158
 		Categories: Mud - Cliffs
 		Tiles:
@@ -579,7 +579,7 @@ Templates:
 	Template@mud-cliff-n-2:
 		Id: 2043
 		Images: well0001.bmp
-		Size: 3,3
+		Size: 3,1
 		Frames: 159, 160, 161
 		Categories: Mud - Cliffs
 		Tiles:
@@ -23508,3 +23508,73 @@ Templates:
 		Tiles:
 			0: Ice
 		Palette: well0012.bmp
+
+MultiBrushCollections:
+	Segmented:
+		MultiBrush@1:
+			Template: 2042
+			Segment:
+				Start: MudCliff.R
+				End: MudCliff.R
+				Points: 0,0, 1,0, 2,0, 3,0
+		MultiBrush@2:
+			Template: 2043
+			Segment:
+				Start: MudCliff.R
+				End: MudCliff.R
+				Points: 0,0, 1,0, 2,0, 3,0
+		MultiBrush@3:
+			Template: 2034
+			Segment:
+				Start: MudCliff.R
+				End: MudCliff.D
+				Points: 0,0, 1,0, 1,1, 1,2, 1,3
+		MultiBrush@4:
+			Template: 2050
+			Segment:
+				Start: MudCliff.D
+				End: MudCliff.D
+				Points: 1,0, 1,1, 1,2, 1,3, 1,4, 1,5
+		MultiBrush@5:
+			Template: 2045
+			Segment:
+				Start: MudCliff.D
+				End: MudCliff.L
+				Points: 2,0, 2,1, 1,1, 0,1
+		MultiBrush@6:
+			Template: 2036
+			Segment:
+				Start: MudCliff.L
+				End: MudCliff.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@7:
+			Template: 2037
+			Segment:
+				Start: MudCliff.L
+				End: MudCliff.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@8:
+			Template: 2048
+			Segment:
+				Start: MudCliff.L
+				End: MudCliff.U
+				Points: 3,1, 2,1, 1,1, 1,0
+		MultiBrush@9:
+			Template: 2049
+			Segment:
+				Start: MudCliff.U
+				End: MudCliff.U
+				Points: 1,5, 1,4, 1,3, 1,2, 1,1, 1,0
+		MultiBrush@10:
+			Template: 2035
+			Segment:
+				Start: MudCliff.U
+				End: MudCliff.R
+				#Points: 1,3, 1,2, 1,1, 2,1, 2,0, 3,0 # Works but tricky
+				Points: 1,3, 1,2, 1,1, 1,0, 2,0
+		#MultiBrush@5:
+		#	Template: 2049
+		#	Segment:
+		#		Start: MudCliff.U
+		#		End: MudCliff.U
+		#		Points: 1,5, 1,4, 1,3, 1,2, 1,1, 1,0
