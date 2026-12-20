@@ -23794,17 +23794,18 @@ MultiBrushCollections:
 		#		End: SandCliff.R
 		#		Points: 1,6, 1,5, 1,4, 1,3, 1,2, 1,1, 1,0, 2,0
 		MultiBrush@32:
-			Template: 2334
+			Template: 2334 #############################
 			Segment:
 				Start: SandCliff.L
 				End: SandCliff.D
-				Points: 3,1, 2,1, 1,1, 1,2, 1,3
+				#Points: 3,1, 2,1, 1,1, 1,2, 1,3 # original
+				Points: 3,1, 2,1, 2,2, 2,3
 		MultiBrush@33:
 			Template: 2331
 			Segment:
 				Start: SandCliff.U
 				End: SandCliff.L
-				Points: 2,3, 2,2, 2,1, 1,1, 0,1
+				Points: 1,3, 1,2, 1,1, 0,1
 		MultiBrush@34:
 			Template: 2333
 			Segment:
@@ -23836,10 +23837,11 @@ MultiBrushCollections:
 			Segment:
 				Start: SandCliff.R
 				End: SandCliff.U
-				Points: 0,2, 1,2, 1,1, 1,0, 2,0
+				#Points: 0,2, 1,2, 1,1, 1,0, 2,0
+				Points: 0,2, 1,2, 1,1, 1,0
 		MultiBrush@37:
 			Template: 2517
 			Segment:
 				Start: SandCliff.D
 				End: SandCliff.R
-				Points: 1,0, 1,1, 1,2, 2,2, 3,2
+				Points: 2,0, 2,1, 2,2, 3,2
