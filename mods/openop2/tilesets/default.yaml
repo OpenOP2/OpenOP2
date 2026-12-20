@@ -23508,6 +23508,85 @@ Templates:
 		Tiles:
 			0: Ice
 		Palette: well0012.bmp
+	########################################################
+	#######################################################
+	# Custom tile blocks
+	######################################################
+	#####################################################
+	Template@sand-cliff-corner-nw-outer:
+		Id: 2514
+		Images: well0008.bmp
+		Size: 3,4
+		Frames: 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186
+		Categories: Sand - Cliffs
+		Tiles:
+			0: ClearSand
+			1: RockSand
+			2: RockSand
+			3: RockSand
+			4: RockSand
+			5: ClearSand
+			6: RockSand
+			7: RockSand
+			8: ClearSand
+			9: RockSand
+			10: RockSand
+			11: ClearSand
+		Palette: well0008.bmp
+	Template@sand-cliff-corner-nw-inner:
+		Id: 2515
+		Images: well0008.bmp
+		Size: 3,3
+		Frames: 187, 188, 189, 190, 191, 192, 193, 194, 195
+		Categories: Sand - Cliffs
+		Tiles:
+			0: ClearSand
+			1: RockSand
+			2: RockSand
+			3: ClearSand
+			4: RockSand
+			5: RockSand
+			6: ClearSand
+			7: RockSand
+			8: RockSand
+		Palette: well0008.bmp
+	Template@sand-cliff-corner-ne-outer:
+		Id: 2516
+		Images: well0008.bmp
+		Size: 3,4
+		Frames: 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285
+		Categories: Sand - Cliffs
+		Tiles:
+			0: RockSand
+			1: RockSand
+			2: ClearSand
+			3: ClearSand
+			4: RockSand
+			5: RockSand
+			6: ClearSand
+			7: RockSand
+			8: RockSand
+			9: RockSand
+			10: RockSand
+			11: RockSand
+		Palette: well0008.bmp
+	Template@sand-cliff-corner-ne-inner:
+		Id: 2517
+		Images: well0008.bmp
+		Size: 3,3
+		Frames: 286, 287, 288, 289, 290, 291, 292, 293, 294
+		Categories: Sand - Cliffs
+		Tiles:
+			0: RockSand
+			1: RockSand
+			2: RockSand
+			3: RockSand
+			4: RockSand
+			5: ClearSand
+			6: RockSand
+			7: RockSand
+			8: RockSand
+		Palette: well0008.bmp
 
 MultiBrushCollections:
 	Segmented:
@@ -23570,11 +23649,167 @@ MultiBrushCollections:
 			Segment:
 				Start: MudCliff.U
 				End: MudCliff.R
-				#Points: 1,3, 1,2, 1,1, 2,1, 2,0, 3,0 # Works but tricky
 				Points: 1,3, 1,2, 1,1, 1,0, 2,0
-		#MultiBrush@5:
-		#	Template: 2049
+		MultiBrush@11:
+			Template: 2039
+			Segment:
+				Start: MudCliff.L
+				End: MudCliff.D
+				Points: 3,1, 2,1, 1,1, 1,2, 1,3
+		MultiBrush@12:
+			Template: 2040
+			Segment:
+				Start: MudCliff.U
+				End: MudCliff.L
+				Points: 2,3, 2,2, 2,1, 1,1, 0,1
+				#Points: 0,1, 1,1, 2,1, 2,2, 2,3
+		MultiBrush@13:
+			Template: 2038
+			Segment:
+				Start: MudCliff.L
+				Inner: MudCliff
+				End: Clear.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@14:
+			Template: 2041
+			Segment:
+				Start: Clear.L
+				Inner: MudCliff
+				End: MudCliff.L
+				#Points: 0,1, 1,1, 2,1
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@15:
+			Template: 2033
+			Segment:
+				Start: MudCliff.L
+				End: MudCliff.U
+				Points: 3,4, 2,4, 2,3, 1,3, 1,2, 1,1, 1,0
+		MultiBrush@16:
+			Template: 2044
+			Segment:
+				Start: MudCliff.D
+				End: MudCliff.L
+				Points: 3,0, 3,1, 2,1, 2,2, 2,3, 1,3, 1,4, 0,4
+		# Sand cliffs
+		MultiBrush@17:
+			Template: 2321
+			Segment:
+				Start: SandCliff.R
+				End: SandCliff.R
+				Points: 0,0, 1,0, 2,0, 3,0
+		MultiBrush@18:
+			Template: 2322
+			Segment:
+				Start: SandCliff.R
+				End: SandCliff.R
+				Points: 0,0, 1,0, 2,0, 3,0
+		MultiBrush@19:
+			Template: 2323
+			Segment:
+				Start: SandCliff.R
+				End: SandCliff.R
+				Points: 0,0, 1,0, 2,0, 3,0
+		# nw-outer 2514 3,4 (old 2326)
+		# nw-inner 2515 3,3
+		# ne-outer 2516 3,4 (old 2336)
+		# ne-inner 2517 3,3
+		MultiBrush@20: # SHORT
+			Template: 2516 # old 2336
+			Segment:
+				Start: SandCliff.R
+				End: SandCliff.D
+				Points: 0,0, 1,0, 1,1, 1,2, 1,3, 1,4
+		#MultiBrush@20: # FULL
+		#	Template: 2336
 		#	Segment:
-		#		Start: MudCliff.U
-		#		End: MudCliff.U
-		#		Points: 1,5, 1,4, 1,3, 1,2, 1,1, 1,0
+		#		Start: SandCliff.R
+		#		End: SandCliff.D
+		#		Points: 0,0, 1,0, 1,1, 1,2, 1,3, 1,4, 1,5
+		MultiBrush@21:
+			Template: 2335
+			Segment:
+				Start: SandCliff.D
+				End: SandCliff.D
+				Points: 1,0, 1,1, 1,2, 1,3, 1,4
+		MultiBrush@22:
+			Template: 2332
+			Segment:
+				Start: SandCliff.D
+				End: SandCliff.L
+				#Points: 2,0, 2,1, 1,1, 0,1 # the matching 2045
+				Points: 1,0, 1,1, 0,1
+		MultiBrush@23:
+			Template: 2324
+			Segment:
+				Start: SandCliff.L
+				End: SandCliff.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@24:
+			Template: 2325
+			Segment:
+				Start: SandCliff.L
+				End: SandCliff.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@25:
+			Template: 2330
+			Segment:
+				Start: SandCliff.L
+				End: SandCliff.U
+				#Points: 3,1, 2,1, 1,1, 1,0 # the matching 2048
+				Points: 3,1, 2,1, 2,0
+		MultiBrush@26:
+			Template: 2328
+			Segment:
+				Start: SandCliff.U
+				End: SandCliff.U
+				Points: 2,4, 2,3, 2,2, 2,1, 2,0
+		MultiBrush@27: # SHORT
+			Template: 2514
+			Segment:
+				Start: SandCliff.U
+				End: SandCliff.R
+				Points: 2,4, 2,3, 2,2, 2,1, 2,0, 3,0
+		#MultiBrush@27: # FULL
+		#	Template: 2326
+		#	Segment:
+		#		Start: SandCliff.U
+		#		End: SandCliff.R
+		#		Points: 1,6, 1,5, 1,4, 1,3, 1,2, 1,1, 1,0, 2,0
+		MultiBrush@28:
+			Template: 2334
+			Segment:
+				Start: SandCliff.L
+				End: SandCliff.D
+				Points: 3,1, 2,1, 1,1, 1,2, 1,3
+		MultiBrush@29:
+			Template: 2331
+			Segment:
+				Start: SandCliff.U
+				End: SandCliff.L
+				Points: 2,3, 2,2, 2,1, 1,1, 0,1
+		MultiBrush@30:
+			Template: 2333
+			Segment:
+				Start: SandCliff.L
+				Inner: SandCliff
+				End: Clear.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@31:
+			Template: 2329
+			Segment:
+				Start: Clear.L
+				Inner: SandCliff
+				End: SandCliff.L
+				Points: 3,1, 2,1, 1,1, 0,1
+		MultiBrush@32:
+			Template: 2327
+			Segment:
+				Start: SandCliff.R
+				End: SandCliff.U
+				Points: 0,0, 1,0, 2,0
+		MultiBrush@33:
+			Template: 2337
+			Segment:
+				Start: SandCliff.U
+				End: SandCliff.R
+				Points: 2,0, 1,0, 0,0
